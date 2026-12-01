@@ -39,11 +39,12 @@ jobs:
     needs: [check-and-lint]
     if: contains(github.event.head_commit.message, '[skip ci]') == false
 
-    runs-on: ${{ matrix.os }}
+    runs-on: ubuntu-latest
     strategy:
       matrix:
         node-version: [22.x, 24.x, 26.x]
-        os: [ubuntu-latest, windows-latest, macos-latest]
+        # waipu is pure network/API code (no native modules) -> Linux-only is enough
+        os: [ubuntu-latest]
 
     steps:
       - uses: ioBroker/testing-action-adapter@v1
