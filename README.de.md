@@ -65,6 +65,9 @@ Die Schnittstellen-Kenntnisse basieren auf der Open-Source-Arbeit an **ha-waipu*
 - Keine Haftung für Schäden oder Ausfälle
 
 ## Changelog
+### 0.1.39
+- „Connection is closed" beim Herunterfahren wird jetzt nur noch als Debug geloggt (kein Fehler mehr beim Unload)
+
 ### 0.1.38
 - Objekt-Dump i18n vervollstaendigt (alle empfohlenen Sprachen)
 - CI: Re-Publish bei vorhandener npm-Version ueberspringen; id-token:write fuer npm Trusted Publishing (Provenance)

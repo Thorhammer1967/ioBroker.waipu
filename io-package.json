@@ -1,21 +1,8 @@
 {
   "common": {
     "name": "waipu",
-    "version": "0.1.38",
+    "version": "0.1.39",
     "news": {
-      "0.1.38": {
-        "en": "Object dump i18n completed; CI hardened for trusted publishing (provenance sign on release)",
-        "de": "Objekt-Dump: Übersetzungen vervollständigt; CI gehärtet für npm Trusted Publishing (Provenance-Signatur beim Release)",
-        "ru": "Дамп объектов: добавлены переводы; CI усилен для доверенной публикации npm (подпись provenance при релизе)",
-        "pt": "Dump de objetos: traducoes concluidas; CI reforcado para publicacao confiavel no npm (assinatura provenance no lancamento)",
-        "nl": "Objectdump: vertalingen voltooid; CI verhard voor vertrouwd publiceren op npm (provenance-handtekening bij release)",
-        "fr": "Dump d'objets : traductions terminees ; CI renforce pour la publication de confiance npm (signature provenance a la release)",
-        "it": "Dump oggetti: traduzioni completate; CI rinforzata per pubblicazione attendibile su npm (firma provenance al rilascio)",
-        "es": "Dump de objetos: traducciones completadas; CI reforzada para publicacion confiable en npm (firma provenance en el lanzamiento)",
-        "pl": "Dump obiektow: uzupelniono tlumaczenia; CI wzmocnione dla zaufanego publikowania na npm (podpis provenance przy wydaniu)",
-        "uk": "Дамп об'єктів: переклади завершено; CI посилено для довіреної публікації на npm (підпис provenance при релізі)",
-        "zh-cn": "对象转储：翻译已补全；CI 已加强以支持 npm 可信发布（发布时带 provenance 签名）"
-      },
       "0.1.37": {
         "en": "Review fixes: English log messages and i18n object names (en/de), common.custom check before deleting stale recording objects, code-level updateInterval bounds (5-1440 min), removed invalid role on channel objects",
         "de": "Review-Fixes: englische Log-Meldungen und i18n-Objektnamen (en/de), common.custom-Pruefung vor dem Loeschen veralteter Aufnahmen, updateInterval-Grenzen im Code (5-1440 Min.), ungueltige role an Kanal-Objekten entfernt",
@@ -93,6 +80,19 @@
         "pl": "Okno nowości skrócone.",
         "uk": "Перелік новин скорочено.",
         "zh-cn": "新闻列表已精简。"
+      },
+      "0.1.39": {
+        "en": "Log 'Connection is closed' during shutdown is now debug-level only (no error on unload)",
+        "de": "Log-Meldung 'Connection is closed' beim Herunterfahren jetzt nur noch debug-Level (kein Fehler mehr beim Unload)",
+        "ru": "Сообщение 'Connection is closed' при завершении теперь только на уровне debug (больше не ошибка при выгрузке)",
+        "pt": "Log 'Connection is closed' durante o encerramento agora é apenas nível debug (não é mais erro no unload)",
+        "nl": "Log 'Connection is closed' tijdens afsluiten is nu alleen debug-niveau (geen fout meer bij unload)",
+        "fr": "Le log 'Connection is closed' lors de l'arrêt est désormais niveau debug uniquement (plus d'erreur au déchargement)",
+        "it": "Il log 'Connection is closed' durante l'arresto è ora solo a livello debug (non più un errore durante l'unload)",
+        "es": "El log 'Connection is closed' durante el cierre ahora es solo nivel debug (ya no es un error al descargar)",
+        "pl": "Log 'Connection is closed' podczas zamykania jest teraz tylko na poziomie debug (to już nie błąd przy rozładowaniu)",
+        "uk": "Лог 'Connection is closed' під час завершення тепер лише рівень debug (більше не помилка при вивантаженні)",
+        "zh-cn": "关闭时的日志 'Connection is closed' 现在仅为 debug 级别（卸载时不再报错）"
       }
     },
     "titleLang": {

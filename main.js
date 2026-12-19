@@ -501,6 +501,14 @@ class Waipu extends utils.Adapter {
   // Fehlerbehandlung
   // --------------------------------------------------------------------
   async _handleError(e, context) {
+    // Beim Herunterfahren (unload) ist die Redis-Verbindung bereits geschlossen —
+    // ein laufender Zyklus kann dann "Connection is closed" werfen. Das ist kein
+    // echter Fehler: nur als debug loggen, wenn der Adapter gerade beendet wird.
+    const msg = e && e.message ? e.message : String(e);
+    if (this._unloading && /connection is closed/i.test(msg)) {
+      this.log.debug(`[${context}] ignored during unload: ${msg}`);
+      return;
+    }
     if (e instanceof WaipuAuthError) {
       this.log.error(`[${context}] Authentication error: ${e.message}`);
       try {
@@ -518,6 +526,7 @@ class Waipu extends utils.Adapter {
   }
 
   async onUnload(callback) {
+    this._unloading = true; // _handleError loggt "Connection is closed" dann nur als debug
     try {
       if (this._timer) {
         this.clearInterval(this._timer);
